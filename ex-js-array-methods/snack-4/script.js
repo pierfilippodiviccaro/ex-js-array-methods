@@ -4,6 +4,12 @@ const posts = [
   { author: 'Fabrizio', date: '12/9/2020', content: 'lorem ipsum...' },
   { author: 'Enrico', date: '09/12/2021', content: 'lorem ipsum...' },
 ]
+const nomeAutore=[]
+for(i=0; i<posts.length; i++){
+  const nome= posts[i]
+  nomeAutore.push(nome.author)
+}
+console.log(nomeAutore);
 
 // Crea un nuovo array coi nomi di tutti gli autori
 // Risultato: ['Marco', 'Luca', 'Fabrizio', 'Enrico']
