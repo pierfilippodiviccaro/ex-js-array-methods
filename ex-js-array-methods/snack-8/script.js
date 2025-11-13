@@ -21,3 +21,9 @@ const students = [
 
 // Recupera la classe dello studente 'Marco Lanci'
 // Risultato: '3C'
+
+function isStudent(classe){
+ return classe.class === "3C"
+}
+const student = students.find(isStudent);
+console.log(student.class); 
